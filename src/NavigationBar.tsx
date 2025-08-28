@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 type NavigationBarProps = {
     number: number
 };
@@ -9,13 +11,17 @@ export default function NavigationBar({ number }: NavigationBarProps) {
                 <div className="text-xl font-bold tracking-wide hover:text-indigo-400">
                     Allocine
                 </div>
-                <div className="flex gap-6 text-sm font-medium">
+                <Link to="/">
                     <div >Accueil</div>
-                    <div >Films</div>
-                    <div >À propos</div>
-                    <div>Panier ({number})</div>
-                </div>
+                </Link>
+                <Link to="/Signin">
+                    <div>Signin</div>
+                </Link>
+                <div >Films</div>
+                <div >À propos</div>
+                <div>Panier ({number})</div>
             </div>
-        </nav>)
+
+        </nav >)
 }
 
